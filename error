@@ -1,0 +1,557 @@
+
+cgonzalez@DESKTOP-QINJ1Q2:/mnt/c/Users/Cgonzalez/Downloads/educadmin-main/educadmin-main/backend$ npx tsc src/main.ts --outDir dist
+src/estudiantes/estudiante.entity.ts:5:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, number> & { name: "id"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+5   @PrimaryGeneratedColumn()
+     ~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:8:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "name"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+8   @Column()
+     ~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:11:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "email"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+11   @Column()
+      ~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:14:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "enrollmentNumber"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+14   @Column()
+      ~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:17:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "department"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+17   @Column()
+      ~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:20:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, number> & { name: "semester"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+20   @Column()
+      ~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:23:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "phone"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+23   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:26:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "address"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+26   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:29:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "birthDate"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+29   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:32:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "emergencyContact"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+32   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:35:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "emergencyPhone"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+35   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiante.entity.ts:38:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Estudiante, string> & { name: "status"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+38   @Column({ default: 'active' })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/estudiantes/estudiantes.controller.ts:9:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+9   @Get()
+    ~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/estudiantes/estudiantes.controller.ts:9:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | (() => Promise<Estudiante[]>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | (() => Promise<Estudiante[]>)'.
+
+9   @Get()
+     ~~~~~
+
+src/estudiantes/estudiantes.controller.ts:14:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+14   @Post()
+     ~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/estudiantes/estudiantes.controller.ts:14:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((data: Partial<Estudiante>) => Promise<Estudiante>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((data: Partial<Estudiante>) => Promise<Estudiante>)'.
+
+14   @Post()
+      ~~~~~~
+
+src/estudiantes/estudiantes.controller.ts:15:10 - error TS1206: Decorators are not valid here.
+
+15   create(@Body() data: Partial<Estudiante>) {
+            ~
+
+src/estudiantes/estudiantes.controller.ts:19:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+19   @Put(':id')
+     ~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/estudiantes/estudiantes.controller.ts:19:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number, data: Partial<Estudiante>) => Promise<Estudiante>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number, data: Partial<Estudiante>) => Promise<Estudiante>)'.
+
+19   @Put(':id')
+      ~~~~~~~~~~
+
+src/estudiantes/estudiantes.controller.ts:20:10 - error TS1206: Decorators are not valid here.
+
+20   update(@Param('id') id: number, @Body() data: Partial<Estudiante>) {
+            ~
+
+src/estudiantes/estudiantes.controller.ts:20:35 - error TS1206: Decorators are not valid here.
+
+20   update(@Param('id') id: number, @Body() data: Partial<Estudiante>) {
+                                     ~
+
+src/estudiantes/estudiantes.controller.ts:24:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+24   @Delete(':id')
+     ~~~~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/estudiantes/estudiantes.controller.ts:24:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<Estudiante>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<Estudiante>)'.
+
+24   @Delete(':id')
+      ~~~~~~~~~~~~~
+
+src/estudiantes/estudiantes.controller.ts:25:10 - error TS1206: Decorators are not valid here.
+
+25   remove(@Param('id') id: number) {
+            ~
+
+src/estudiantes/estudiantes.service.ts:9:5 - error TS1206: Decorators are not valid here.
+
+9     @InjectRepository(Estudiante)
+      ~
+
+src/profesores/dto/create-profesor.dto.ts:4:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "name"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+4   @IsString()
+     ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:5:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "name"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+5   @IsNotEmpty()
+     ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:8:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "email"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+8   @IsEmail()
+     ~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:11:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "department"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+11   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:12:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "department"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+12   @IsNotEmpty()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:15:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "specialization"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+15   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:16:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "specialization"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+16   @IsNotEmpty()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:19:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "phone"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+19   @IsOptional()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:20:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "phone"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+20   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:23:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "address"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+23   @IsOptional()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:24:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "address"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+24   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:27:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "hireDate"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+27   @IsOptional()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:28:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "hireDate"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+28   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:31:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "salary"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+31   @IsOptional()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:32:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "salary"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+32   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:35:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "status"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+35   @IsOptional()
+      ~~~~~~~~~~~~
+
+src/profesores/dto/create-profesor.dto.ts:36:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<CreateProfesorDto, string> & { name: "status"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+36   @IsString()
+      ~~~~~~~~~~
+
+src/profesores/profesor.entity.ts:5:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, number> & { name: "id"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+5   @PrimaryGeneratedColumn()
+     ~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/profesores/profesor.entity.ts:8:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, string> & { name: "name"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+8   @Column()
+     ~~~~~~~~
+
+src/profesores/profesor.entity.ts:11:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, string> & { name: "email"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+11   @Column()
+      ~~~~~~~~
+
+src/profesores/profesor.entity.ts:14:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, string> & { name: "department"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+14   @Column()
+      ~~~~~~~~
+
+src/profesores/profesor.entity.ts:17:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, string> & { name: "specialization"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+17   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/profesores/profesor.entity.ts:20:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, string> & { name: "phone"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+20   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/profesores/profesor.entity.ts:23:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, Date> & { name: "hireDate"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+23   @Column({ type: 'date', nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/profesores/profesor.entity.ts:26:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<Profesor, string> & { name: "address"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+26   @Column({ nullable: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/profesores/profesores.controller.ts:10:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+10   @Get()
+     ~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/profesores/profesores.controller.ts:10:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | (() => Promise<Profesor[]>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | (() => Promise<Profesor[]>)'.
+
+10   @Get()
+      ~~~~~
+
+src/profesores/profesores.controller.ts:15:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+15   @Get(':id')
+     ~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/profesores/profesores.controller.ts:15:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<Profesor>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<Profesor>)'.
+
+15   @Get(':id')
+      ~~~~~~~~~~
+
+src/profesores/profesores.controller.ts:16:11 - error TS1206: Decorators are not valid here.
+
+16   findOne(@Param('id', ParseIntPipe) id: number) {
+             ~
+
+src/profesores/profesores.controller.ts:20:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+20   @Post()
+     ~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/profesores/profesores.controller.ts:20:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((dto: CreateProfesorDto) => Promise<Profesor>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((dto: CreateProfesorDto) => Promise<Profesor>)'.
+
+20   @Post()
+      ~~~~~~
+
+src/profesores/profesores.controller.ts:21:10 - error TS1206: Decorators are not valid here.
+
+21   create(@Body() dto: CreateProfesorDto) {
+            ~
+
+src/profesores/profesores.controller.ts:25:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+25   @Put(':id')
+     ~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/profesores/profesores.controller.ts:25:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number, dto: UpdateProfesorDto) => Promise<Profesor>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number, dto: UpdateProfesorDto) => Promise<Profesor>)'.
+
+25   @Put(':id')
+      ~~~~~~~~~~
+
+src/profesores/profesores.controller.ts:26:10 - error TS1206: Decorators are not valid here.
+
+26   update(@Param('id', ParseIntPipe) id: number, @Body() dto: UpdateProfesorDto) {
+            ~
+
+src/profesores/profesores.controller.ts:26:49 - error TS1206: Decorators are not valid here.
+
+26   update(@Param('id', ParseIntPipe) id: number, @Body() dto: UpdateProfesorDto) {
+                                                   ~
+
+src/profesores/profesores.controller.ts:30:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+30   @Delete(':id')
+     ~~~~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/profesores/profesores.controller.ts:30:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<void>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<void>)'.
+
+30   @Delete(':id')
+      ~~~~~~~~~~~~~
+
+src/profesores/profesores.controller.ts:31:10 - error TS1206: Decorators are not valid here.
+
+31   remove(@Param('id', ParseIntPipe) id: number) {
+            ~
+
+src/profesores/profesores.service.ts:11:5 - error TS1206: Decorators are not valid here.
+
+11     @InjectRepository(Profesor)
+       ~
+
+src/users/user.entity.ts:5:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<User, number> & { name: "id"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+5   @PrimaryGeneratedColumn()
+     ~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/users/user.entity.ts:8:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<User, string> & { name: "nombre"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+8   @Column()
+     ~~~~~~~~
+
+src/users/user.entity.ts:11:4 - error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'ClassFieldDecoratorContext<User, string> & { name: "email"; private: false; static: false; }' is not assignable to parameter of type 'string | symbol'.
+
+11   @Column({ unique: true })
+      ~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/users/users.controller.ts:9:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+9   @Get()
+    ~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/users/users.controller.ts:9:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | (() => Promise<User[]>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | (() => Promise<User[]>)'.
+
+9   @Get()
+     ~~~~~
+
+src/users/users.controller.ts:14:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+14   @Post()
+     ~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/users/users.controller.ts:14:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((data: Partial<User>) => Promise<User>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((data: Partial<User>) => Promise<User>)'.
+
+14   @Post()
+      ~~~~~~
+
+src/users/users.controller.ts:15:10 - error TS1206: Decorators are not valid here.
+
+15   create(@Body() data: Partial<User>): Promise<User> {
+            ~
+
+src/users/users.controller.ts:19:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+19   @Put(':id')
+     ~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/users/users.controller.ts:19:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number, data: Partial<User>) => Promise<User>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number, data: Partial<User>) => Promise<User>)'.
+
+19   @Put(':id')
+      ~~~~~~~~~~
+
+src/users/users.controller.ts:20:10 - error TS1206: Decorators are not valid here.
+
+20   update(@Param('id') id: number, @Body() data: Partial<User>): Promise<User> {
+            ~
+
+src/users/users.controller.ts:20:35 - error TS1206: Decorators are not valid here.
+
+20   update(@Param('id') id: number, @Body() data: Partial<User>): Promise<User> {
+                                     ~
+
+src/users/users.controller.ts:24:3 - error TS1241: Unable to resolve signature of method decorator when called as an expression.
+  The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+
+24   @Delete(':id')
+     ~~~~~~~~~~~~~~
+
+  node_modules/typescript/lib/lib.decorators.legacy.d.ts:21:82
+    21 declare type MethodDecorator = <T>(target: Object, propertyKey: string | symbol, descriptor: TypedPropertyDescriptor<T>) => TypedPropertyDescriptor<T> | void;
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    An argument for 'descriptor' was not provided.
+
+src/users/users.controller.ts:24:4 - error TS1270: Decorator function return type 'void | TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<User>)'.
+  Type 'TypedPropertyDescriptor<unknown>' is not assignable to type 'void | ((id: number) => Promise<User>)'.
+
+24   @Delete(':id')
+      ~~~~~~~~~~~~~
+
+src/users/users.controller.ts:25:10 - error TS1206: Decorators are not valid here.
+
+25   remove(@Param('id') id: number) {
+            ~
+
+src/users/users.service.ts:9:5 - error TS1206: Decorators are not valid here.
+
+9     @InjectRepository(User)
+      ~
+
+
+Found 82 errors in 10 files.
+
+Errors  Files
+    12  src/estudiantes/estudiante.entity.ts:5
+    12  src/estudiantes/estudiantes.controller.ts:9
+     1  src/estudiantes/estudiantes.service.ts:9
+    17  src/profesores/dto/create-profesor.dto.ts:4
+     8  src/profesores/profesor.entity.ts:5
+    15  src/profesores/profesores.controller.ts:10
+     1  src/profesores/profesores.service.ts:11
+     3  src/users/user.entity.ts:5
+    12  src/users/users.controller.ts:9
+     1  src/users/users.service.ts:9
